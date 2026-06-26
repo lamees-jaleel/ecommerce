@@ -1,0 +1,87 @@
+.hero-carousel {
+  width: 92%;
+  margin: 120px auto 40px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.hero-carousel .carousel-item {
+  height: 520px;
+}
+
+.hero-carousel img {
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.82);
+}
+
+.glass-caption {
+  left: 8%;
+  right: auto;
+  bottom: 50%;
+  transform: translateY(50%);
+  max-width: 450px;
+  padding: 35px;
+  text-align: left;
+  border-radius: 26px;
+
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+}
+
+.glass-caption h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.glass-caption p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #fff;
+}
+
+.hero-btn {
+  margin-top: 10px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: #ff7aa2;
+  color: #fff;
+  font-weight: 600;
+}
+
+.hero-btn:hover {
+  background: #ff5f91;
+  color: #fff;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  width: 8%;
+}
+
+@media (max-width: 768px) {
+  .hero-carousel {
+    margin-top: 110px;
+  }
+
+  .hero-carousel .carousel-item {
+    height: 430px;
+  }
+
+  .glass-caption {
+    left: 5%;
+    right: 5%;
+    max-width: none;
+    padding: 24px;
+  }
+
+  .glass-caption h1 {
+    font-size: 30px;
+  }
+}

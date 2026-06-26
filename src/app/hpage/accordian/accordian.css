@@ -1,0 +1,68 @@
+.accordion-section {
+  padding: 60px 0;
+}
+
+.accordion-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #3b2f2f;
+}
+
+.accordion-subtitle {
+  color: #6b5a5a;
+  font-size: 16px;
+}
+
+.glass-accordion {
+  max-width: 900px;
+  margin: auto;
+}
+
+.glass-accordion .accordion-item {
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 22px;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.25);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+.glass-accordion .accordion-button {
+  padding: 22px 26px;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: #3b2f2f;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  box-shadow: none;
+}
+
+.glass-accordion .accordion-button:not(.collapsed) {
+  background: rgba(255, 122, 162, 0.25);
+  color: #3b2f2f;
+}
+
+.glass-accordion .accordion-button:focus {
+  box-shadow: none;
+}
+
+.glass-accordion .accordion-body {
+  padding: 22px 26px;
+  color: #5f4c4c;
+  line-height: 1.7;
+
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.glass-accordion .accordion-button::after {
+  filter: brightness(0.5);
+}

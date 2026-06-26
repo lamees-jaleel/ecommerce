@@ -1,0 +1,26 @@
+<div class="product-wrapper py-5">
+  <div class="card product-card mx-auto">
+
+    <div class="product-img-box">
+      <img
+        [src]="productData.image"
+        [alt]="productData.title"
+        class="product-img">
+    </div>
+
+    <div class="card-body text-center">
+      <span class="badge product-badge">Best Seller</span>
+
+      <h2 class="card-title">{{ productData.title }}</h2>
+
+      <h4 class="price">₹{{ productData.price }}</h4>
+
+      <a
+        class="btn order-btn"
+        [routerLink]="['/productdetails', productData.id]">
+        View Details
+      </a>
+    </div>
+
+  </div>
+</div>
